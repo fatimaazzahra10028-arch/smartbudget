@@ -1,0 +1,36 @@
+[project]
+name = "smartbudget"
+version = "1.1.0"
+description = "SmartBudget: Sistem Cek Kelayakan Belanja dan Status Keuangan Harian - pembuat keputusan sebelum transaksi."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Fatima Azzahra", email = "noreply@example.com" }]
+dependencies = [
+  "flet>=1.1.4,<1.3",
+]
+
+[tool.flet]
+org = "id.ac.uinsalatiga"
+product = "SmartBudget"
+company = "UIN Salatiga"
+copyright = "Copyright (C) 2026 Fatima Azzahra"
+orientation = "portrait_up"
+
+[tool.flet.app]
+path = "."
+
+[tool.flet.splash]
+color = "#007AFF"
+dark_color = "#007AFF"
+
+[tool.flet.android]
+adaptive_icon_background = "#007AFF"
+
+[tool.flet.android.permission]
+# Tidak memerlukan internet; aplikasi bekerja sepenuhnya offline.
+"android.permission.INTERNET" = false
+
+[tool.flet.web]
+route_url_strategy = "hash"
+pwa_theme_color = "#007AFF"
+pwa_background_color = "#007AFF"

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.flet/
+venv/
+.venv/
+build/
