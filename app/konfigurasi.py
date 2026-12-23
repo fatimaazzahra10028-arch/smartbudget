@@ -1,7 +1,6 @@
-"""Pengaturan yang perlu kamu isi sendiri setelah aplikasi diterbitkan."""
 
-# Alamat website SmartBudget setelah di-hosting (contoh: "https://smartbudget.pages.dev").
-URL_WEB = ""
+# Alamat website SmartBudget setelah di-hosting 
+URL_WEB = "https://smartbudgetty.netlify.app"
 
-# Alamat unduhan file .apk (contoh: tautan GitHub Releases atau Google Drive).
-URL_APK = ""
+# Alamat unduhan file .apk 
+URL_APK = "https://github.com/fatimaazzahra10028-arch/smartbudget/releases/latest/download/smartbudget.apk"
